@@ -1,6 +1,11 @@
 "use client";
 import { useState } from "react";
 
+import GenerateComment from "@/components/GenerateComment";
+
+// e coloca no JSX:
+<GenerateComment />
+
 // =============================================
 // LINKEDIN SAAS — COLE ESSE ARQUIVO NO v0.dev
 // Depois conecte as variáveis do Supabase
